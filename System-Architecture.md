@@ -1,7 +1,3 @@
-### Module Breakdown
-
-The codebase is intentionally modular, consisting of four main layers. It follows the "Functional Core, Imperative Shell" pattern, strictly separating side-effects from pure business logic.
-
 ## Backend Architecture (Clojure)
 
 The backend consists of four main layers:
