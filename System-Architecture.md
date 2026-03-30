@@ -22,7 +22,7 @@ The backend consists of four main layers:
 * **The Testing Layer (`maze_test.clj`):**
   A dedicated test suite built using the **Midje** testing framework. Because the business logic resides entirely in the Functional Core (`maze.clj` and `maze_solver.clj`), we can thoroughly test the mathematical accuracy of complex pathfinding algorithms without needing to spin up a mock server or fake HTTP requests.
 
-## 🖥️ Frontend Architecture (Angular)
+## Frontend Architecture (Angular)
 
 The frontend consists of four main layers:
 
