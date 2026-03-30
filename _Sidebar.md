@@ -1,5 +1,5 @@
 * [Home](Home)
-* [Tech Stack](Tech Stack)
+* [Tech Stack](Tech-Stack)
 * [System Architecture](System-Architecture)
 * [Maze Generation](Maze-Generation)
 * [Pathfinding Algorithms](Pathfinding-Algorithms)
