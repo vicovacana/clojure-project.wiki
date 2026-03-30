@@ -18,7 +18,7 @@ Calculates the path from start to finish based on the requested algorithm.
     "grid": [[...]],
     "start": [9, 0],
     "end": [0, 9],
-    "algorithm": "a-star" // Options: "a-star", "bfs", "dfs", "dijkstra"
+    "algorithm": "a-star" // Options: "a-star", "bfs"
   }
 ** Response:
  ** history: An array of coordinates representing the exact order in which the algorithm explored the cells.
