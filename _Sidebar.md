@@ -2,4 +2,4 @@
 * [System Architecture](System-Architecture)
 * [Maze Generation](Maze-Generation)
 * [Pathfinding Algorithms](Pathfinding-Algorithms)
-* [API Reference](API-Reference)
+* [API](API)
