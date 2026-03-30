@@ -4,3 +4,4 @@
 * [Maze Generation](Maze-Generation)
 * [Pathfinding Algorithms](Pathfinding-Algorithms)
 * [API](API)
+* [Future Improvements](Future-Improvements)
