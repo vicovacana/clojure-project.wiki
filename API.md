@@ -1,17 +1,20 @@
 The Angular frontend and Clojure backend communicate via a RESTful JSON API.
 
-### **POST /generate**
-* Request payload: null (uses default value) or {size: (number)}
-* Response: Returns the full grid state (wall boolean values for N, S, E, W), the starting/ending coordinates, and the generation history array used for the building animation.
+### `POST /generate`
+Generates a new maze grid.
+* **Request Payload:** `null` (uses default size) OR `{ "size": 10 }`
+* **Response:**
+  * `grid`: The full grid state (wall boolean values for N, S, E, W).
+  * `start` / `end`: Starting and ending coordinates.
+  * `history`: An array of steps used for the maze-building animation on the frontend.
 
-### **POST /solve**
-* Request payload:
-`{`
-  `"grid": [[...]], `
-  `"start": [9, 0],`
-  `"end": [0, 9],`
-  `"algorithm": "a-star" // Options: "a-star", "bfs"`
-`}`
-* Response:
-**history**: An array of coordinates representing the order in which the algorithm explored the cells.
-**path**: An array of coordinates representing the final, shortest route to the target.
+### `POST /solve`
+Calculates the path from start to finish based on the requested algorithm.
+* **Request Payload:**
+  ```json
+  {
+    "grid": [[...]],
+    "start": [9, 0],
+    "end": [0, 9],
+    "algorithm": "a-star" // Options: "a-star", "bfs", "dfs", "dijkstra"
+  }
