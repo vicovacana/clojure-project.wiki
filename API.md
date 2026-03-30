@@ -13,5 +13,5 @@ The Angular frontend and Clojure backend communicate via a RESTful JSON API.
   `"algorithm": "a-star" // Options: "a-star", "bfs"`
 `}`
 * Response:
-- history: An array of coordinates representing the order in which the algorithm explored the cells.
-- path: An array of coordinates representing the final, shortest route to the target.
+history: An array of coordinates representing the order in which the algorithm explored the cells.
+path: An array of coordinates representing the final, shortest route to the target.
