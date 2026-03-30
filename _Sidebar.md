@@ -5,3 +5,4 @@
 * [Pathfinding Algorithms](Pathfinding-Algorithms)
 * [API](API)
 * [Future Improvements](Future-Improvements)
+* [References and literature](References-and-literature)
