@@ -39,3 +39,4 @@ Coordinates communication with the Clojure backend. Responsibilities: Fetching g
 While primarily a presentational component, the `maze` component is specifically responsible for translating the game state into dynamic visual feedback.
 * **State-to-DOM Mapping:** It receives the complex grid data structure and exploration history from the `game` component via `@Input()` bindings and maps that data to the DOM.
 * **Animation Logic:** It contains the dedicated UI logic required to sequence, time, and render animations step-by-step (e.g., visualizing the generation process or the pathfinding traversal).
+* **Interactive Event Handling:** The Angular client utilizes event listeners to capture real-time user inputs (keyboard arrows/mouse clicks). It maintains a reactive state of the user's current position and dynamically constructs a manual `history` array.
