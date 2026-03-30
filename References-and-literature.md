@@ -3,6 +3,11 @@
 * https://clojure.org/api/cheatsheet
 * https://github.com/marick/Midje
 
+### Wiki
+* https://en.wikipedia.org/wiki/Maze_generation_algorithm
+* https://en.wikipedia.org/wiki/A*_search_algorithm
+* https://en.wikipedia.org/wiki/Breadth-first_search
+
 ### YouTube
 * https://www.youtube.com/watch?v=uctN47p_KVk&t
 * https://www.youtube.com/watch?v=HyK_Q5rrcr4&t
