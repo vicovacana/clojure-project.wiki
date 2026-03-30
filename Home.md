@@ -1,4 +1,4 @@
-#Maze Generator & Pathfinding Visualizer#
+#Maze Generator & Pathfinding Visualizer
 
 A full-stack web application that dynamically generates complex mazes and visualizes how different pathfinding algorithms search for the shortest path from start to finish.
 
