@@ -19,5 +19,5 @@ Calculates the path from start to finish based on the requested algorithm.
     "algorithm": "a-star" // Options: "a-star", "bfs", "dfs", "dijkstra"
   }
 * Response:
-* * history: An array of coordinates representing the exact order in which the algorithm explored the cells.
-* * path: An array of coordinates representing the final, shortest route to the target.
+ * history: An array of coordinates representing the exact order in which the algorithm explored the cells.
+ * path: An array of coordinates representing the final, shortest route to the target.
