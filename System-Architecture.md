@@ -16,7 +16,7 @@ The backend consists of four main layers:
   This module is dedicated entirely to graph traversal and pathfinding algorithms (`solve-a-star`, `solve-bfs`, ...). By isolating the solvers from the generators, the system remains highly scalable. These functions take an immutable grid state and coordinates as input, and calculate the shortest path and exploration history without ever mutating the original grid.
 
 * **The Testing Layer (`maze_test.clj`):**
-  A dedicated test suite built using the **Midje** testing framework. Because the business logic resides entirely in the Functional Core (`maze.clj` and `maze_solver.clj`), we can thoroughly test the mathematical accuracy of complex pathfinding algorithms without needing to spin up a mock server or fake HTTP requests.
+  A dedicated test suite built using the **Midje** testing framework.
 
 ## Frontend Architecture (Angular)
 
