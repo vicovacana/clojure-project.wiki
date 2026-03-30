@@ -9,6 +9,6 @@ The codebase is intentionally modular, consisting of four main layers:
 
 2. **maze.clj**: Contains functions for maze generation.
 
-3. **maze_test.clj**: A dedicated test suite built using the Midje testing framework.
+3. **maze_solver.clj**: Contains functions for search algorithms (solve-a-star, solve-bfs).
 
-4. **maze_solver.clj**: Contains functions for search algorithms (solve-a-star, solve-bfs).
+4. **maze_test.clj**: A dedicated test suite built using the Midje testing framework.
