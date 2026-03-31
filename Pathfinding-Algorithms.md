@@ -1,4 +1,4 @@
-The application supports two search algorithms for solving the maze. All algorithms are implemented in Clojure using immutable data structures to ensure side-effect-free execution.
+The application supports two search algorithms for solving the maze.
 
 ## 1. Breadth-First Search (BFS)
 Data Structure: Queue (FIFO).
