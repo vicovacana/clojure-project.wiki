@@ -6,7 +6,7 @@ The backend is strictly functional, utilizing immutable data structures to perfo
 * **Clojure:** The core language.
 * **Ring:** The foundational HTTP server abstraction. Used as middleware to handle request/response cycles and automatically parse JSON payloads into native Clojure maps.
 * **Compojure:** A concise routing library built on top of Ring, used to define clear, RESTful API endpoints (`/generate`, `/solve`).
-* **Midje:** A Behavior-Driven Development (BDD) testing framework. Used to write highly readable, declarative tests for the core algorithms, ensuring mathematical correctness without needing to mock HTTP requests.
+* **Midje:** A Behavior-Driven Development (BDD) testing framework. Used to write highly readable, declarative tests.
 
 ### Frontend (Angular)
 The frontend acts purely as a rendering client and state manager, completely decoupled from the algorithmic logic.
