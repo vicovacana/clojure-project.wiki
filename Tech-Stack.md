@@ -3,7 +3,7 @@ This project separating the functional algorithms on the backend from the reacti
 ### Backend (Clojure)
 The backend is strictly functional, utilizing immutable data structures to perform complex graph traversals safely and predictably.
 
-* **Clojure:** The core language, chosen for its functional purity and robust standard library for collections (Sets, Queues, Vectors).
+* **Clojure:** The core language.
 * **Ring:** The foundational HTTP server abstraction. Used as middleware to handle request/response cycles and automatically parse JSON payloads into native Clojure maps.
 * **Compojure:** A concise routing library built on top of Ring, used to define clear, RESTful API endpoints (`/generate`, `/solve`).
 * **Midje:** A Behavior-Driven Development (BDD) testing framework. Used to write highly readable, declarative tests for the core algorithms, ensuring mathematical correctness (e.g., verifying that BFS and Dijkstra return the exact same path length) without needing to mock HTTP requests.
