@@ -7,6 +7,6 @@ The Result: This creates a "Perfect Maze" — a maze with no loops and exactly o
 
 ## 2. Braid Maze Modifier (Shortcuts)
 Because "Perfect Mazes" are actually quite simple for smart algorithms like A* to solve, I added a custom modifier.
-After the DFS generation is complete, a secondary function scans the grid and randomly knocks down a specific percentage of internal walls, strictly preserving the outer boundaries.
+After the DFS generation is complete, a secondary function scans the grid and randomly knocks down a specific percentage (15%) of internal walls, strictly preserving the outer boundaries.
 
 The Result: This introduces loops, shortcuts, and open spaces. It transforms the strict maze into a complex graph, forcing the pathfinding algorithms to actually weigh different options and find the absolute shortest path.
